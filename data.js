@@ -8,7 +8,7 @@ window.COMPETITOR_DATA = {
   "site": {
     "title": "AI 视频竞品每日功能监控",
     "subtitle": "产品视角 · 每日追踪 DeeVid / TapNow / LibTV / Higgsfield / 小云雀AI / Runway / Pika / 可灵Kling / Luma / Vidu / 即梦AI / 海螺AI / Sora / PixVerse / RunningHub / RHTV / OpenArt / Pollo AI / Updream / OiiOii / Elser.AI / Pexo / Shotlab / LTX Studio / SkyReels / Storyboarder 的功能动态",
-    "updated": "2026-11-27"
+    "updated": "2026-11-30"
   },
   "competitors": [
     {
@@ -199,6 +199,19 @@ window.COMPETITOR_DATA = {
     }
   ],
   "updates": [
+    {
+      "competitor": "pixeldojo",
+      "date": "2026-11-29",
+      "title": "PixelDojo 推出 Sensei 图像修复与特效延展功能",
+      "details": [
+        "可在 Sensei 中处理面部变化、手部异常等图像问题",
+        "特效完成后可选择生成视频、尝试其他风格或更换场景",
+        "Sensei 新增后续修改建议、语音输入及拍照/相册输入"
+      ],
+      "type": "新功能",
+      "source": "https://pixeldojo.ai/changelog/2026-11",
+      "sourceName": "PixelDojo 官网"
+    },
     {
       "competitor": "hiapi",
       "date": "2026-11-27",
