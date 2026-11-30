@@ -8,7 +8,7 @@ window.COMPETITOR_DATA = {
   "site": {
     "title": "AI 视频竞品每日功能监控",
     "subtitle": "产品视角 · 每日追踪 DeeVid / TapNow / LibTV / Higgsfield / 小云雀AI / Runway / Pika / 可灵Kling / Luma / Vidu / 即梦AI / 海螺AI / Sora / PixVerse / RunningHub / RHTV / OpenArt / Pollo AI / Updream / OiiOii / Elser.AI / Pexo / Shotlab / LTX Studio / SkyReels / Storyboarder 的功能动态",
-    "updated": "2026-11-30"
+    "updated": "2026-12-01"
   },
   "competitors": [
     {
@@ -199,6 +199,18 @@ window.COMPETITOR_DATA = {
     }
   ],
   "updates": [
+    {
+      "competitor": "pixeldojo",
+      "date": "2026-11-30",
+      "title": "平台接入 Seedream 5.5 模型",
+      "details": [
+        "新场景默认使用 Seedream 5.5",
+        "视频功能支持使用 Seedream 5.5 保持角色一致"
+      ],
+      "type": "模型更新",
+      "source": "https://pixeldojo.ai/changelog/2026-11",
+      "sourceName": "PixelDojo 官网"
+    },
     {
       "competitor": "pixeldojo",
       "date": "2026-11-29",
