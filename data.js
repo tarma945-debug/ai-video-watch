@@ -8,7 +8,7 @@ window.COMPETITOR_DATA = {
   "site": {
     "title": "AI 视频竞品每日功能监控",
     "subtitle": "产品视角 · 每日追踪 DeeVid / TapNow / LibTV / Higgsfield / 小云雀AI / Runway / Pika / 可灵Kling / Luma / Vidu / 即梦AI / 海螺AI / Sora / PixVerse / RunningHub / RHTV / OpenArt / Pollo AI / Updream / OiiOii / Elser.AI / Pexo / Shotlab / LTX Studio / SkyReels / Storyboarder 的功能动态",
-    "updated": "2026-12-01"
+    "updated": "2026-12-02"
   },
   "competitors": [
     {
@@ -199,6 +199,19 @@ window.COMPETITOR_DATA = {
     }
   ],
   "updates": [
+    {
+      "competitor": "pixeldojo",
+      "date": "2026-12-01",
+      "title": "Pixel Dojo 视频与图像创作功能升级",
+      "details": [
+        "音乐视频新增 12 种流派，可按流派布景、灯光和运镜拍摄，旧样式归入最接近流派。",
+        "音乐视频支持整首歌拍摄，最长 3 分 45 秒，分段一镜到底、口型同步且人脸一致；拍摄前可确认并更换表演者和地点。",
+        "平台为 Seedream 5.5 增加 Auto·3K 图像生成，Canvas 与 API 可用；Film Studio 可保存剧组，并可在成片后编辑场景重拍。"
+      ],
+      "type": "产品升级",
+      "source": "https://pixeldojo.ai/changelog/2026-12",
+      "sourceName": "PixelDojo 官网"
+    },
     {
       "competitor": "pixeldojo",
       "date": "2026-11-30",
