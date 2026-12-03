@@ -8,7 +8,7 @@ window.COMPETITOR_DATA = {
   "site": {
     "title": "AI 视频竞品每日功能监控",
     "subtitle": "产品视角 · 每日追踪 DeeVid / TapNow / LibTV / Higgsfield / 小云雀AI / Runway / Pika / 可灵Kling / Luma / Vidu / 即梦AI / 海螺AI / Sora / PixVerse / RunningHub / RHTV / OpenArt / Pollo AI / Updream / OiiOii / Elser.AI / Pexo / Shotlab / LTX Studio / SkyReels / Storyboarder 的功能动态",
-    "updated": "2026-12-02"
+    "updated": "2026-12-04"
   },
   "competitors": [
     {
@@ -199,6 +199,32 @@ window.COMPETITOR_DATA = {
     }
   ],
   "updates": [
+    {
+      "competitor": "hiapi",
+      "date": "2026-12-03",
+      "title": "HiAPI 接入 Midjourney Niji、混元图像3.0 并更新 Gemini Omni 路由",
+      "details": [
+        "平台接入 Midjourney Niji 图像生成模型，提供 niji 能力。",
+        "平台接入腾讯混元图像3.0，提供文生图与指令编辑两条路线，支持宽高比预设、每请求1-4张图及可复现种子。",
+        "gemini-omni-1.1-flash 请求已透明路由至 Gemini Omni 1.2 Flash，旧模型 ID 暂可继续使用，建议迁移至新 ID。"
+      ],
+      "type": "模型更新",
+      "source": "https://hiapi.ai/en/changelog",
+      "sourceName": "HiAPI 官网"
+    },
+    {
+      "competitor": "pixeldojo",
+      "date": "2026-12-03",
+      "title": "PixelDojo Film Studio 场景编辑与音乐视频功能更新",
+      "details": [
+        "Film Studio 新增场景列表编辑，可拖动排序、在成片中新增或删除场景，并支持用自有视频作为新场景（最长30秒）。",
+        "音乐视频新增 Duet（beta），支持两位歌手轮流演唱，各自段落单独拍摄。",
+        "音乐视频时长上限从3分45秒提升至5分钟，并改进演出者服装在整片中的一致性。"
+      ],
+      "type": "新功能",
+      "source": "https://pixeldojo.ai/changelog/2026-12",
+      "sourceName": "PixelDojo 官网"
+    },
     {
       "competitor": "pixeldojo",
       "date": "2026-12-01",
