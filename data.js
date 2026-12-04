@@ -8,7 +8,7 @@ window.COMPETITOR_DATA = {
   "site": {
     "title": "AI 视频竞品每日功能监控",
     "subtitle": "产品视角 · 每日追踪 DeeVid / TapNow / LibTV / Higgsfield / 小云雀AI / Runway / Pika / 可灵Kling / Luma / Vidu / 即梦AI / 海螺AI / Sora / PixVerse / RunningHub / RHTV / OpenArt / Pollo AI / Updream / OiiOii / Elser.AI / Pexo / Shotlab / LTX Studio / SkyReels / Storyboarder 的功能动态",
-    "updated": "2026-12-04"
+    "updated": "2026-12-05"
   },
   "competitors": [
     {
@@ -199,6 +199,31 @@ window.COMPETITOR_DATA = {
     }
   ],
   "updates": [
+    {
+      "competitor": "hiapi",
+      "date": "2026-12-04",
+      "title": "HiAPI 上线 LTX 2.5 合成视频模型",
+      "details": [
+        "新增 ltx-2.5/compositing 视频生成模型，支持合成能力。",
+        "新增 properties 与 x-hiapi-estimated-seconds 参数。"
+      ],
+      "type": "模型更新",
+      "source": "https://hiapi.ai/en/changelog",
+      "sourceName": "HiAPI 官网"
+    },
+    {
+      "competitor": "pixeldojo",
+      "date": "2026-12-04",
+      "title": "PixelDojo 发布 FLUX 3.1 图像模型与 Shot Builder",
+      "details": [
+        "FLUX 3.1 Image 可生成最高 4K 照片级图像。",
+        "支持一次编辑或合成最多 10 张照片、局部重绘、快速模式和 Web grounding。",
+        "Shot Builder 提供 3D 舞台，可布置人物姿态、物体、相机与灯光并渲染画面。"
+      ],
+      "type": "新功能",
+      "source": "https://pixeldojo.ai/changelog/2026-12",
+      "sourceName": "PixelDojo 官网"
+    },
     {
       "competitor": "hiapi",
       "date": "2026-12-03",
