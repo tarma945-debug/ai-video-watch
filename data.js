@@ -8,7 +8,7 @@ window.COMPETITOR_DATA = {
   "site": {
     "title": "AI 视频竞品每日功能监控",
     "subtitle": "产品视角 · 每日追踪 DeeVid / TapNow / LibTV / Higgsfield / 小云雀AI / Runway / Pika / 可灵Kling / Luma / Vidu / 即梦AI / 海螺AI / Sora / PixVerse / RunningHub / RHTV / OpenArt / Pollo AI / Updream / OiiOii / Elser.AI / Pexo / Shotlab / LTX Studio / SkyReels / Storyboarder 的功能动态",
-    "updated": "2026-12-06"
+    "updated": "2026-12-08"
   },
   "competitors": [
     {
@@ -199,6 +199,19 @@ window.COMPETITOR_DATA = {
     }
   ],
   "updates": [
+    {
+      "competitor": "pixeldojo",
+      "date": "2026-12-07",
+      "title": "PixelDojo 接入 HappyWan 视频模型",
+      "details": [
+        "平台接入 HappyWan（即 Black Falcon/Wan 4.0）视频模型。",
+        "单次可生成最长 45 秒视频，包含剪辑、台词与音乐。",
+        "支持最多 50 张图片、10 段视频、10 段音频，并可在多个工作室与移动端选用。"
+      ],
+      "type": "模型更新",
+      "source": "https://pixeldojo.ai/changelog/2026-12",
+      "sourceName": "PixelDojo 官网"
+    },
     {
       "competitor": "higgsfield",
       "date": "2026-12-05",
