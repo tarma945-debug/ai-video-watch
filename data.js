@@ -8,7 +8,7 @@ window.COMPETITOR_DATA = {
   "site": {
     "title": "AI 视频竞品每日功能监控",
     "subtitle": "产品视角 · 每日追踪 DeeVid / TapNow / LibTV / Higgsfield / 小云雀AI / Runway / Pika / 可灵Kling / Luma / Vidu / 即梦AI / 海螺AI / Sora / PixVerse / RunningHub / RHTV / OpenArt / Pollo AI / Updream / OiiOii / Elser.AI / Pexo / Shotlab / LTX Studio / SkyReels / Storyboarder 的功能动态",
-    "updated": "2026-12-08"
+    "updated": "2026-12-10"
   },
   "competitors": [
     {
@@ -199,6 +199,32 @@ window.COMPETITOR_DATA = {
     }
   ],
   "updates": [
+    {
+      "competitor": "hiapi",
+      "date": "2026-12-09",
+      "title": "HiAPI 接入 Nano Banana 3 与 MiniMax H3 Max",
+      "details": [
+        "平台接入 Google Nano Banana 3，支持文生图、参考图编辑及1K/2K/4K/8K输出",
+        "平台接入 MiniMax H3 Max 参考视频生成模型",
+        "Nano Banana 3 支持透明背景 PNG 输出"
+      ],
+      "type": "模型更新",
+      "source": "https://hiapi.ai/en/changelog",
+      "sourceName": "HiAPI 官网"
+    },
+    {
+      "competitor": "pixeldojo",
+      "date": "2026-12-09",
+      "title": "Pixel Dojo 接入 FLUX 3.1 Video",
+      "details": [
+        "支持文本或起始图生成带声音视频，最长20秒、最高4K",
+        "可添加最多8个照片、视频或音频参考引导镜头",
+        "支持视频重绘/编辑，并提供 Fast 与 Quality 模式"
+      ],
+      "type": "模型更新",
+      "source": "https://pixeldojo.ai/changelog/2026-12",
+      "sourceName": "PixelDojo 官网"
+    },
     {
       "competitor": "pixeldojo",
       "date": "2026-12-07",
