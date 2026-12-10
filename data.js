@@ -8,7 +8,7 @@ window.COMPETITOR_DATA = {
   "site": {
     "title": "AI 视频竞品每日功能监控",
     "subtitle": "产品视角 · 每日追踪 DeeVid / TapNow / LibTV / Higgsfield / 小云雀AI / Runway / Pika / 可灵Kling / Luma / Vidu / 即梦AI / 海螺AI / Sora / PixVerse / RunningHub / RHTV / OpenArt / Pollo AI / Updream / OiiOii / Elser.AI / Pexo / Shotlab / LTX Studio / SkyReels / Storyboarder 的功能动态",
-    "updated": "2026-12-10"
+    "updated": "2026-12-11"
   },
   "competitors": [
     {
@@ -199,6 +199,32 @@ window.COMPETITOR_DATA = {
     }
   ],
   "updates": [
+    {
+      "competitor": "higgsfield",
+      "date": "2026-12-10",
+      "title": "Higgsfield 推出 Musical Cards 视频卡片工具",
+      "details": [
+        "可基于人物照片、姓名或事实生成带原创歌曲的短卡通视频",
+        "支持20至120秒、9:16竖屏及可选歌词字幕",
+        "提供多种音乐风格与场合主题，Web 和 Higgsfield MCP 可用"
+      ],
+      "type": "新功能",
+      "source": "https://higgsfield.ai/creator-hub/changelog",
+      "sourceName": "Higgsfield 官网"
+    },
+    {
+      "competitor": "pixeldojo",
+      "date": "2026-12-10",
+      "title": "PixelDojo 新增图像编辑、图层编辑与视频工具升级",
+      "details": [
+        "图片新增全屏编辑器，支持描述修改、涂抹区域、修复文字、裁剪、放大和去背景",
+        "支持将图片拆分为图层，逐层移动、缩放、旋转、隐藏、替换并合并",
+        "Video Editor 更名为 Auto Edit，多个图像与视频工具采用新布局"
+      ],
+      "type": "新功能",
+      "source": "https://pixeldojo.ai/changelog/2026-12",
+      "sourceName": "PixelDojo 官网"
+    },
     {
       "competitor": "hiapi",
       "date": "2026-12-09",
