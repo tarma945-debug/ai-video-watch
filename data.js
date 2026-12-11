@@ -8,7 +8,7 @@ window.COMPETITOR_DATA = {
   "site": {
     "title": "AI 视频竞品每日功能监控",
     "subtitle": "产品视角 · 每日追踪 DeeVid / TapNow / LibTV / Higgsfield / 小云雀AI / Runway / Pika / 可灵Kling / Luma / Vidu / 即梦AI / 海螺AI / Sora / PixVerse / RunningHub / RHTV / OpenArt / Pollo AI / Updream / OiiOii / Elser.AI / Pexo / Shotlab / LTX Studio / SkyReels / Storyboarder 的功能动态",
-    "updated": "2026-12-11"
+    "updated": "2026-12-12"
   },
   "competitors": [
     {
@@ -199,6 +199,32 @@ window.COMPETITOR_DATA = {
     }
   ],
   "updates": [
+    {
+      "competitor": "hiapi",
+      "date": "2026-12-11",
+      "title": "Hiapi 平台接入 FLUX 3.1 Video 视频模型",
+      "details": [
+        "标准版和快速版各提供三种视频生成模式",
+        "支持文生视频、单图起始帧及多模态参考生成",
+        "新增六种生成路线"
+      ],
+      "type": "模型更新",
+      "source": "https://hiapi.ai/en/changelog",
+      "sourceName": "HiAPI 官网"
+    },
+    {
+      "competitor": "pixeldojo",
+      "date": "2026-12-11",
+      "title": "PixelDojo 升级图像/视频编辑与历史记录功能",
+      "details": [
+        "新增图像编辑器，支持裁剪、绘画、加图层、放大与应用效果",
+        "顶部菜单调整为图像、视频、编辑、工作室和更多",
+        "图像/视频页历史记录可按当前模型或全部模型查看"
+      ],
+      "type": "产品升级",
+      "source": "https://pixeldojo.ai/changelog/2026-12",
+      "sourceName": "PixelDojo 官网"
+    },
     {
       "competitor": "higgsfield",
       "date": "2026-12-10",
