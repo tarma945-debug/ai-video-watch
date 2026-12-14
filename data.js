@@ -8,7 +8,7 @@ window.COMPETITOR_DATA = {
   "site": {
     "title": "AI 视频竞品每日功能监控",
     "subtitle": "产品视角 · 每日追踪 DeeVid / TapNow / LibTV / Higgsfield / 小云雀AI / Runway / Pika / 可灵Kling / Luma / Vidu / 即梦AI / 海螺AI / Sora / PixVerse / RunningHub / RHTV / OpenArt / Pollo AI / Updream / OiiOii / Elser.AI / Pexo / Shotlab / LTX Studio / SkyReels / Storyboarder 的功能动态",
-    "updated": "2026-12-14"
+    "updated": "2026-12-15"
   },
   "competitors": [
     {
@@ -199,6 +199,32 @@ window.COMPETITOR_DATA = {
     }
   ],
   "updates": [
+    {
+      "competitor": "hiapi",
+      "date": "2026-12-14",
+      "title": "Nano Banana 3 新增图层拆分、放大与抠图能力",
+      "details": [
+        "Nano Banana 3 新增图层拆分、放大和抠图三条能力路线。",
+        "图层拆分可输出 3–6 层，背景计为一层。",
+        "抠图将每个对象输出为透明 PNG。"
+      ],
+      "type": "新功能",
+      "source": "https://hiapi.ai/en/changelog",
+      "sourceName": "HiAPI 官网"
+    },
+    {
+      "competitor": "pixeldojo",
+      "date": "2026-12-14",
+      "title": "PixelDojo 平台接入 Kling 4.5 Preview 与 Ideogram 4.6，并扩展视频生成能力",
+      "details": [
+        "平台接入 Kling 4.5 Preview，支持一次生成最长 45 秒带对白和声音的视频。",
+        "视频可先以 480p 草稿测试，再渲染 1080p；支持用图片作为首帧、尾帧或两端。",
+        "Character Studio 新场景可选 Ideogram 4.6，适合海报、封面和含文字镜头。"
+      ],
+      "type": "模型更新",
+      "source": "https://pixeldojo.ai/changelog/2026-12",
+      "sourceName": "PixelDojo 官网"
+    },
     {
       "competitor": "pixeldojo",
       "date": "2026-12-13",
