@@ -8,7 +8,7 @@ window.COMPETITOR_DATA = {
   "site": {
     "title": "AI 视频竞品每日功能监控",
     "subtitle": "产品视角 · 每日追踪 DeeVid / TapNow / LibTV / Higgsfield / 小云雀AI / Runway / Pika / 可灵Kling / Luma / Vidu / 即梦AI / 海螺AI / Sora / PixVerse / RunningHub / RHTV / OpenArt / Pollo AI / Updream / OiiOii / Elser.AI / Pexo / Shotlab / LTX Studio / SkyReels / Storyboarder 的功能动态",
-    "updated": "2026-12-15"
+    "updated": "2026-12-16"
   },
   "competitors": [
     {
@@ -199,6 +199,45 @@ window.COMPETITOR_DATA = {
     }
   ],
   "updates": [
+    {
+      "competitor": "hiapi",
+      "date": "2026-12-15",
+      "title": "hiapi 接入 Kling 4.5 Preview",
+      "details": [
+        "支持文生视频与图生视频",
+        "图生视频可输入首帧、可选尾帧图及提示词",
+        "生成时长3–45秒，默认1080p"
+      ],
+      "type": "模型更新",
+      "source": "https://hiapi.ai/en/changelog",
+      "sourceName": "HiAPI 官网"
+    },
+    {
+      "competitor": "pixeldojo",
+      "date": "2026-12-15",
+      "title": "pixeldojo 接入 PixVerse V7",
+      "details": [
+        "支持最长60秒单镜头并带声音",
+        "支持文生/图生视频，最高2K",
+        "可添加图片、视频和音频参考"
+      ],
+      "type": "模型更新",
+      "source": "https://pixeldojo.ai/changelog/2026-12",
+      "sourceName": "PixelDojo 官网"
+    },
+    {
+      "competitor": "pixverse",
+      "date": "2026-12-15",
+      "title": "PixVerse 发布 V7 视频模型",
+      "details": [
+        "面向专业视频制作的前沿AI视频模型",
+        "宣称速度更快、精度更高、成本更低",
+        "称在Artificial Analysis文生视频第一、图生视频并列第一"
+      ],
+      "type": "模型更新",
+      "source": "https://pixverse.ai/en/blog/pixverse-unveils-v7",
+      "sourceName": "PixVerse 官网"
+    },
     {
       "competitor": "hiapi",
       "date": "2026-12-14",
