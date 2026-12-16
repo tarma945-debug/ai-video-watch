@@ -8,7 +8,7 @@ window.COMPETITOR_DATA = {
   "site": {
     "title": "AI 视频竞品每日功能监控",
     "subtitle": "产品视角 · 每日追踪 DeeVid / TapNow / LibTV / Higgsfield / 小云雀AI / Runway / Pika / 可灵Kling / Luma / Vidu / 即梦AI / 海螺AI / Sora / PixVerse / RunningHub / RHTV / OpenArt / Pollo AI / Updream / OiiOii / Elser.AI / Pexo / Shotlab / LTX Studio / SkyReels / Storyboarder 的功能动态",
-    "updated": "2026-12-16"
+    "updated": "2026-12-17"
   },
   "competitors": [
     {
@@ -199,6 +199,44 @@ window.COMPETITOR_DATA = {
     }
   ],
   "updates": [
+    {
+      "competitor": "hiapi",
+      "date": "2026-12-16",
+      "title": "HiAPI 接入 Gemini Omni 1.2 视频编辑模型",
+      "details": [
+        "平台接入 gemini-omni-1.2-flash/video-edit。",
+        "支持对最长 15 秒、最大 64 MB 的公共 HTTPS 视频进行提示词引导编辑。",
+        "可选 1–10 张参考图，输出保持源片段时长与构图并支持多分辨率。"
+      ],
+      "type": "模型更新",
+      "source": "https://hiapi.ai/en/changelog",
+      "sourceName": "HiAPI 官网"
+    },
+    {
+      "competitor": "pixeldojo",
+      "date": "2026-12-16",
+      "title": "PixelDojo 发布 P-Image-2 图像模型与 Copy Motion 视频功能",
+      "details": [
+        "P-Image-2 约 10 秒生成图像，支持最多 10 张照片的一致性编辑和 Max 复检。",
+        "Copy Motion 可用一张照片将视频人物替换为用户，保留动作、镜头与声音。",
+        "Copy Motion 提供模板，并支持上传 2–30 秒自选片段及 480p/720p/Fast 质量。"
+      ],
+      "type": "新功能",
+      "source": "https://pixeldojo.ai/changelog/2026-12",
+      "sourceName": "PixelDojo 官网"
+    },
+    {
+      "competitor": "pixverse",
+      "date": "2026-12-16",
+      "title": "PixVerse ChatGPT 插件升级接入 V7",
+      "details": [
+        "ChatGPT 用户可在同一聊天中构思、生成视频并进行基础编辑。",
+        "视频生成使用 PixVerse 最新 V7 模型。"
+      ],
+      "type": "产品升级",
+      "source": "https://pixverse.ai/en/blog/pixverse-upgrades-chatgpt-plugin-with-v7",
+      "sourceName": "PixVerse 官网"
+    },
     {
       "competitor": "hiapi",
       "date": "2026-12-15",
