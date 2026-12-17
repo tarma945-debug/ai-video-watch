@@ -8,7 +8,7 @@ window.COMPETITOR_DATA = {
   "site": {
     "title": "AI 视频竞品每日功能监控",
     "subtitle": "产品视角 · 每日追踪 DeeVid / TapNow / LibTV / Higgsfield / 小云雀AI / Runway / Pika / 可灵Kling / Luma / Vidu / 即梦AI / 海螺AI / Sora / PixVerse / RunningHub / RHTV / OpenArt / Pollo AI / Updream / OiiOii / Elser.AI / Pexo / Shotlab / LTX Studio / SkyReels / Storyboarder 的功能动态",
-    "updated": "2026-12-17"
+    "updated": "2026-12-18"
   },
   "competitors": [
     {
@@ -199,6 +199,19 @@ window.COMPETITOR_DATA = {
     }
   ],
   "updates": [
+    {
+      "competitor": "pixeldojo",
+      "date": "2026-12-17",
+      "title": "Muse Image 2 与 Muse Video 2 发布，参考图支持原位替换",
+      "details": [
+        "新增 Muse Video 2，可生成4至30秒带对话和声音的完整场景。",
+        "新增 Muse Image 2，约15秒生成2K写实图像，并支持最多10张照片保持一致编辑。",
+        "多个视频和图像页面的参考照片新增 Replace 按钮，可原位替换且保留编号和提示词。"
+      ],
+      "type": "模型更新",
+      "source": "https://pixeldojo.ai/changelog/2026-12",
+      "sourceName": "PixelDojo 官网"
+    },
     {
       "competitor": "hiapi",
       "date": "2026-12-16",
