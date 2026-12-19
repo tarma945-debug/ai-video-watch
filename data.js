@@ -8,7 +8,7 @@ window.COMPETITOR_DATA = {
   "site": {
     "title": "AI 视频竞品每日功能监控",
     "subtitle": "产品视角 · 每日追踪 DeeVid / TapNow / LibTV / Higgsfield / 小云雀AI / Runway / Pika / 可灵Kling / Luma / Vidu / 即梦AI / 海螺AI / Sora / PixVerse / RunningHub / RHTV / OpenArt / Pollo AI / Updream / OiiOii / Elser.AI / Pexo / Shotlab / LTX Studio / SkyReels / Storyboarder 的功能动态",
-    "updated": "2026-12-18"
+    "updated": "2026-12-20"
   },
   "competitors": [
     {
@@ -199,6 +199,32 @@ window.COMPETITOR_DATA = {
     }
   ],
   "updates": [
+    {
+      "competitor": "higgsfield",
+      "date": "2026-12-19",
+      "title": "Higgsfield 发布 Anime Studio",
+      "details": [
+        "支持从脚本、漫画或想法生成3–45秒带声音动漫场景",
+        "提供动漫角色、场景、道具图像模式，支持1K/2K/4K",
+        "支持480p/1080p视频、30+画风、节奏与日语/英语配音"
+      ],
+      "type": "新功能",
+      "source": "https://higgsfield.ai/creator-hub/changelog",
+      "sourceName": "Higgsfield 官网"
+    },
+    {
+      "competitor": "hiapi",
+      "date": "2026-12-19",
+      "title": "HiAPI 接入多款视频与图像新模型",
+      "details": [
+        "平台接入 happywan-prime 视频续写、参考生视频、图生视频",
+        "平台接入 Muse Image 2.0 与 Muse Video 2.0 多端点",
+        "平台接入 Seedance 2.6 文生视频、图生视频、参考生视频"
+      ],
+      "type": "模型更新",
+      "source": "https://hiapi.ai/en/changelog",
+      "sourceName": "HiAPI 官网"
+    },
     {
       "competitor": "pixeldojo",
       "date": "2026-12-17",
