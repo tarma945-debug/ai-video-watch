@@ -8,7 +8,7 @@ window.COMPETITOR_DATA = {
   "site": {
     "title": "AI 视频竞品每日功能监控",
     "subtitle": "产品视角 · 每日追踪 DeeVid / TapNow / LibTV / Higgsfield / 小云雀AI / Runway / Pika / 可灵Kling / Luma / Vidu / 即梦AI / 海螺AI / Sora / PixVerse / RunningHub / RHTV / OpenArt / Pollo AI / Updream / OiiOii / Elser.AI / Pexo / Shotlab / LTX Studio / SkyReels / Storyboarder 的功能动态",
-    "updated": "2026-12-20"
+    "updated": "2026-12-22"
   },
   "competitors": [
     {
@@ -199,6 +199,18 @@ window.COMPETITOR_DATA = {
     }
   ],
   "updates": [
+    {
+      "competitor": "luma",
+      "date": "2026-12-21",
+      "title": "Luma 推出 Luma Build 创意应用商店",
+      "details": [
+        "Luma 发布 Luma Build",
+        "定位为面向创意者的应用商店"
+      ],
+      "type": "产品升级",
+      "source": "https://lumalabs.ai/news/introducing-luma-build",
+      "sourceName": "Luma Dream Machine 官网"
+    },
     {
       "competitor": "higgsfield",
       "date": "2026-12-19",
