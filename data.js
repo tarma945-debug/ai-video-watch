@@ -8,7 +8,7 @@ window.COMPETITOR_DATA = {
   "site": {
     "title": "AI 视频竞品每日功能监控",
     "subtitle": "产品视角 · 每日追踪 DeeVid / TapNow / LibTV / Higgsfield / 小云雀AI / Runway / Pika / 可灵Kling / Luma / Vidu / 即梦AI / 海螺AI / Sora / PixVerse / RunningHub / RHTV / OpenArt / Pollo AI / Updream / OiiOii / Elser.AI / Pexo / Shotlab / LTX Studio / SkyReels / Storyboarder 的功能动态",
-    "updated": "2026-12-22"
+    "updated": "2026-12-23"
   },
   "competitors": [
     {
@@ -199,6 +199,19 @@ window.COMPETITOR_DATA = {
     }
   ],
   "updates": [
+    {
+      "competitor": "pixeldojo",
+      "date": "2026-12-22",
+      "title": "PixelDojo 平台接入 Seedance 2.6 Flash，并支持在 Dify 工作流生成图像/视频",
+      "details": [
+        "Seedance 2.6 Flash 上线，定位快速动作视频生成",
+        "支持提示词、照片或最多10张参考图，视频最长30秒、带声音、720p/1080p",
+        "Dify Marketplace 可安装 PixelDojo 与 Pixel Router，在工作流中生成图像和视频"
+      ],
+      "type": "模型更新",
+      "source": "https://pixeldojo.ai/changelog/2026-12",
+      "sourceName": "PixelDojo 官网"
+    },
     {
       "competitor": "luma",
       "date": "2026-12-21",
