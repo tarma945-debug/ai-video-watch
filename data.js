@@ -8,7 +8,7 @@ window.COMPETITOR_DATA = {
   "site": {
     "title": "AI 视频竞品每日功能监控",
     "subtitle": "产品视角 · 每日追踪 DeeVid / TapNow / LibTV / Higgsfield / 小云雀AI / Runway / Pika / 可灵Kling / Luma / Vidu / 即梦AI / 海螺AI / Sora / PixVerse / RunningHub / RHTV / OpenArt / Pollo AI / Updream / OiiOii / Elser.AI / Pexo / Shotlab / LTX Studio / SkyReels / Storyboarder 的功能动态",
-    "updated": "2026-12-23"
+    "updated": "2026-12-25"
   },
   "competitors": [
     {
@@ -199,6 +199,31 @@ window.COMPETITOR_DATA = {
     }
   ],
   "updates": [
+    {
+      "competitor": "hiapi",
+      "date": "2026-12-24",
+      "title": "HiAPI 接入 Seedance 2.6 Flash 视频模型",
+      "details": [
+        "支持文生视频、图生视频和参考生视频",
+        "支持 480p/720p/1080p、4–30 秒及同步音频",
+        "参考生视频可用图像、视频、音频参考，并支持编辑与延长模式"
+      ],
+      "type": "模型更新",
+      "source": "https://hiapi.ai/en/changelog",
+      "sourceName": "HiAPI 官网"
+    },
+    {
+      "competitor": "pixeldojo",
+      "date": "2026-12-24",
+      "title": "PixelDojo 图像/视频模型页新增快捷切换模型",
+      "details": [
+        "图像和视频模型页可在设置旁查看并切换模型",
+        "切换模型后保留当前提示词"
+      ],
+      "type": "新功能",
+      "source": "https://pixeldojo.ai/changelog/2026-12",
+      "sourceName": "PixelDojo 官网"
+    },
     {
       "competitor": "pixeldojo",
       "date": "2026-12-22",
