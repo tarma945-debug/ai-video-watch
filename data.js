@@ -196,9 +196,128 @@ window.COMPETITOR_DATA = {
       "name": "Sand.ai",
       "url": "https://sand.ai/",
       "tagline": ""
+    },
+    {
+      "id": "movieflow",
+      "name": "MovieFlow",
+      "url": "https://movieflow.ai/",
+      "tagline": ""
     }
   ],
   "updates": [
+    {
+      "competitor": "movieflow",
+      "date": "2026-12-24",
+      "title": "MovieFlow 模型菜单提供 Seedance 2.6 Flash",
+      "details": [
+        "Seedance 2.6 Flash 出现在 MovieFlow 模型菜单",
+        "支持 1080p/720p 快速生成选项",
+        "适用于草稿、覆盖和社交剪辑"
+      ],
+      "type": "模型更新",
+      "source": "https://movieflow.ai/blog/seedance-2-6-flash-use-cases-workflows-movieflow-2026",
+      "sourceName": "MovieFlow 官网"
+    },
+    {
+      "competitor": "movieflow",
+      "date": "2026-12-24",
+      "title": "MovieFlow 平台接入 Seedance 2.6 Flash 视频模型",
+      "details": [
+        "平台提供 Seedance 2.6 Flash 视频模型",
+        "支持 1080p 和 720p"
+      ],
+      "type": "模型更新",
+      "source": "https://movieflow.ai/blog/seedance-2-6-flash-movieflow-what-it-is-how-to-use-2026",
+      "sourceName": "MovieFlow 官网"
+    },
+    {
+      "competitor": "movieflow",
+      "date": "2026-12-24",
+      "title": "MovieFlow 上线 MovieFlow-3.0 视频模型",
+      "details": [
+        "MovieFlow-3.0 位于公开模型列表",
+        "可作为视频模型用于短片制作"
+      ],
+      "type": "模型更新",
+      "source": "https://movieflow.ai/blog/movieflow-3-0-what-it-is-how-to-use-2026",
+      "sourceName": "MovieFlow 官网"
+    },
+    {
+      "competitor": "movieflow",
+      "date": "2026-12-24",
+      "title": "MovieFlow 六个模型支持最长 30 秒单片段",
+      "details": [
+        "六个模型现可生成单条最长 30 秒片段",
+        "适用于长镜头创作"
+      ],
+      "type": "新功能",
+      "source": "https://movieflow.ai/blog/30-second-ai-video-clips-seedance-wan-movieflow-2026",
+      "sourceName": "MovieFlow 官网"
+    },
+    {
+      "competitor": "movieflow",
+      "date": "2026-12-24",
+      "title": "MovieFlow Agent 接入 Claude Opus 5.6 与 Sonnet 5.6",
+      "details": [
+        "MovieFlow Agent 中可选 Claude Opus 5.6 和 Sonnet 5.6",
+        "可按制作步骤选择 thinking mode",
+        "用于影片制作与渲染前流程"
+      ],
+      "type": "模型更新",
+      "source": "https://movieflow.ai/blog/claude-opus-5-6-sonnet-5-6-movieflow-agent-film-guide-2026",
+      "sourceName": "MovieFlow 官网"
+    },
+    {
+      "competitor": "movieflow",
+      "date": "2026-12-24",
+      "title": "MovieFlow 接入 GPT Image 2.6 Flare 与 Sunburst",
+      "details": [
+        "平台接入 GPT Image 2.6 Flare 与 Sunburst",
+        "用于准备角色图片和首帧",
+        "涉及尺寸设置与小修"
+      ],
+      "type": "模型更新",
+      "source": "https://movieflow.ai/blog/gpt-image-2-6-flare-sunburst-character-first-frames-2026",
+      "sourceName": "MovieFlow 官网"
+    },
+    {
+      "competitor": "movieflow",
+      "date": "2026-12-24",
+      "title": "MovieFlow 提供 HappyWan Prime 与 45 秒镜头",
+      "details": [
+        "MovieFlow 提供 HappyWan Prime",
+        "包含多种模式",
+        "支持 45 秒镜头"
+      ],
+      "type": "模型更新",
+      "source": "https://movieflow.ai/blog/happywan-prime-vs-happywan-modes-45-second-shots-2026",
+      "sourceName": "MovieFlow 官网"
+    },
+    {
+      "competitor": "movieflow",
+      "date": "2026-12-24",
+      "title": "MovieFlow 推出 MCP 连接 AI 助手创建视频",
+      "details": [
+        "通过 MCP 连接 MovieFlow 与 AI 助手",
+        "可连接 Claude、Codex、Cursor 或 WorkBuddy",
+        "可在 AI 助手中创建 AI 视频"
+      ],
+      "type": "新功能",
+      "source": "https://movieflow.ai/blog/movieflow-mcp-claude-codex-cursor-create-ai-video-chat-2026",
+      "sourceName": "MovieFlow 官网"
+    },
+    {
+      "competitor": "movieflow",
+      "date": "2026-12-24",
+      "title": "MovieFlow 接入 Seedance 2.6 视频模型",
+      "details": [
+        "Seedance 2.6 加入 MovieFlow 公开模型菜单",
+        "支持 720p、1080p 和 4K 输出"
+      ],
+      "type": "模型更新",
+      "source": "https://movieflow.ai/blog/seedance-2-6-movieflow-what-it-is-how-to-use-2026",
+      "sourceName": "MovieFlow 官网"
+    },
     {
       "competitor": "hiapi",
       "date": "2026-12-24",
