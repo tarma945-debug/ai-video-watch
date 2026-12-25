@@ -8,7 +8,7 @@ window.COMPETITOR_DATA = {
   "site": {
     "title": "AI 视频竞品每日功能监控",
     "subtitle": "产品视角 · 每日追踪 DeeVid / TapNow / LibTV / Higgsfield / 小云雀AI / Runway / Pika / 可灵Kling / Luma / Vidu / 即梦AI / 海螺AI / Sora / PixVerse / RunningHub / RHTV / OpenArt / Pollo AI / Updream / OiiOii / Elser.AI / Pexo / Shotlab / LTX Studio / SkyReels / Storyboarder 的功能动态",
-    "updated": "2026-12-25"
+    "updated": "2026-12-26"
   },
   "competitors": [
     {
@@ -205,6 +205,19 @@ window.COMPETITOR_DATA = {
     }
   ],
   "updates": [
+    {
+      "competitor": "pixeldojo",
+      "date": "2026-12-25",
+      "title": "Pixel Dojo 接入 Gemini Omni Flash 1.2 视频模型",
+      "details": [
+        "支持首尾帧、参考图像/片段、编辑或延展视频",
+        "支持原生音频生成，分辨率从 360p 草稿到 4K",
+        "适合社交短片、照片动画、片段延展与带声视频编辑"
+      ],
+      "type": "模型更新",
+      "source": "https://pixeldojo.ai/guides/google-gemini-omni-flash",
+      "sourceName": "PixelDojo 官网"
+    },
     {
       "competitor": "movieflow",
       "date": "2026-12-24",
